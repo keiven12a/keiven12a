@@ -32,14 +32,32 @@
 
 ---
 
-## <img src="https://img.icons8.com/3d-fluency/32/user-male-circle.png" width="28" align="center" alt="About icon" /> About Me
 
--  Software Engineering student at **Mekelle University**.
--  Interested in **Full-Stack Development** and software design.
--  Improving my skills through practical software projects.
--  Enjoy teamwork, collaboration, and solving real-world problems.
--  Based in **Ethiopia**.
--  My goal is to grow into a professional Full-Stack Developer.
+<h2>
+  <img src="https://img.icons8.com/3d-fluency/32/user-male-circle.png"
+       width="28" align="center" alt="About icon" />
+  About Me
+</h2>
+
+<table>
+  <tr>
+    <td width="65%" valign="middle">
+      <ul>
+        <li>Software Engineering student at <b>Mekelle University</b>.</li>
+        <li>Interested in <b>Full-Stack Development</b> and software design.</li>
+        <li>Improving my skills through practical software projects.</li>
+        <li>Enjoy teamwork, collaboration, and solving real-world problems.</li>
+        <li>Based in <b>Ethiopia</b>.</li>
+        <li>My goal is to grow into a professional Full-Stack Developer.</li>
+      </ul>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="developer.png"
+           width="300"
+           alt="Developer working on a computer" />
+    </td>
+  </tr>
+</table>
 
 ---
 
